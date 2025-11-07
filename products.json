@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Бургер класичний",
+    "price": 5.5,
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=d3f4b2a2f1e6d1f3b8f8b3d6b3a6a5c8",
+    "description": "Соковитий бургер з сиром та овочами"
+  },
+  {
+    "id": 2,
+    "name": "Піцца Маргарита",
+    "price": 7.0,
+    "image": "https://images.unsplash.com/photo-1548365328-9e0a5e6a8c1b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=5a1f7f2d3d9b4a6b0c0a5a6d3b3c2f1a",
+    "description": "Класична піца з томатами та сиром"
+  },
+  {
+    "id": 3,
+    "name": "Хот-дог зі смаком",
+    "price": 4.0,
+    "image": "https://images.unsplash.com/photo-1545235617-9465a0f0f6f9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=8a2b3c4d5e6f7a8b9c0d",
+    "description": "Апетитний хот-дог з соусами"
+  }
+]

@@ -1,0 +1,37 @@
+
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#0a84ff;
+  --text:#222;
+  --muted:#666;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:var(--text)}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;background:linear-gradient(90deg,#fff,#f3f6ff);box-shadow:0 1px 4px rgba(10,10,10,0.05)}
+.topbar h1{margin:0;font-size:18px}
+.status{font-size:13px;color:var(--muted)}
+
+main{display:flex;gap:20px;padding:18px;max-width:1100px;margin:20px auto}
+
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;flex:1}
+.card{background:var(--card);border-radius:10px;padding:12px;box-shadow:0 6px 18px rgba(16,24,40,0.04);display:flex;flex-direction:column;gap:8px}
+.card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+.card h3{margin:0;font-size:16px}
+.card p{margin:0;font-size:13px;color:var(--muted)}
+.card .price{font-weight:600;margin-top:6px}
+
+.cart{width:320px;background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.04);height:fit-content}
+.cart h2{margin-top:0}
+button{cursor:pointer;border:0;padding:10px 12px;border-radius:8px;background:#eee}
+button.primary{background:var(--accent);color:#fff}
+.small{font-size:13px;color:var(--muted)}
+
+/* modal */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.4);padding:20px}
+.modal.hidden{display:none}
+.modal-content{background:var(--card);padding:18px;border-radius:10px;max-width:480px;width:100%}
+.modal-content h3{margin-top:0}
+.modal-content form label{display:block;margin:8px 0;font-size:14px}
+.modal-content input, .modal-content select{width:100%;padding:8px;border-radius:6px;border:1px solid #e6e9ef;margin-top:6px}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodBuy — Магазин онлайн</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>FoodBuy — Магазин онлайн</h1>
+    <div id="status" class="status">Завантаження...</div>
+  </header>
+
+  <main>
+    <section id="products" class="products"></section>
+
+    <aside class="cart">
+      <h2>Кошик</h2>
+      <div id="cart-list">Кошик порожній</div>
+      <div id="cart-total"></div>
+      <button id="checkoutBtn" class="primary" disabled>Оформити замовлення</button>
+    </aside>
+  </main>
+
+  <!-- Checkout modal -->
+  <div id="checkoutModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Оформлення замовлення</h3>
+      <form id="checkoutForm">
+        <label>Ім'я користувача<input name="name" type="text" required></label>
+        <label>Кімната / Адреса <input name="room" type="text" required></label>
+        <label>Спосіб оплати
+          <select name="payment" required>
+            <option value="Tatra">Tatra (EUR)</option>
+            <option value="PUMB">PUMB (UAH, бот перераховує)</option>
+            <option value="Cash">Готівка</option>
+          </select>
+        </label>
+        <div class="modal-actions">
+          <button type="submit" class="primary">Підтвердити та надіслати</button>
+          <button type="button" id="cancelCheckout">Скасувати</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
